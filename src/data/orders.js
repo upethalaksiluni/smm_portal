@@ -1,0 +1,32 @@
+export const orders = [
+    {
+        id: "ORD-1001",
+        service: "Telegram Members",
+        quantity: 5000,
+        charge: 2.1,
+        status: "Completed",
+        startCount: 1200,
+        remains: 0,
+        date: "2025-04-12",
+    },
+    {
+        id: "ORD-1002",
+        service: "Instagram Likes",
+        quantity: 300,
+        charge: 0.54,
+        status: "Pending",
+        startCount: 0,
+        remains: 300,
+        date: "2025-04-13",
+    },
+    {
+        id: "ORD-1003",
+        service: "YouTube Views",
+        quantity: 10000,
+        charge: 6.9,
+        status: "Processing",
+        startCount: 250,
+        remains: 9120,
+        date: "2025-04-13",
+    },
+]
